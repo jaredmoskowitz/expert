@@ -21,7 +21,12 @@ Also resolve the profiles directory:
 echo "$PLUGIN_ROOT/profiles"
 ```
 
-Read the current mode from the mode file first. Then list available profiles by reading `*.md` filenames in the profiles directory.
+The mode file is untracked runtime state and may not exist yet (fresh clone/install). Read the current mode from the mode file first; if the file is missing or empty, treat the current mode as `off`. Before **writing** the mode file, make sure its directory exists:
+```bash
+mkdir -p "$PLUGIN_ROOT/data"
+```
+
+Then list available profiles by reading `*.md` filenames in the profiles directory.
 
 ### If argument is "on":
 
