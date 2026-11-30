@@ -9,8 +9,7 @@
   <p align="center">
     <a href="#install">Install</a> &#8226;
     <a href="#profiles">Profiles</a> &#8226;
-    <a href="#add-your-own">Add Your Own</a> &#8226;
-    <a href="LICENSE">MIT License</a>
+    <a href="#add-your-own">Add Your Own</a>
   </p>
 </p>
 
@@ -61,8 +60,8 @@ It sits between you and Claude. You speak plain english. Claude gets expert-leve
 Register the marketplace and install the plugin:
 
 ```bash
-claude plugin marketplace add https://github.com/VeryLegit/expert
-claude plugin install expert@expert
+claude plugin marketplace add jaredmoskowitz/expert
+claude plugin install expert@expert-local
 ```
 
 Restart Claude Code. Done.

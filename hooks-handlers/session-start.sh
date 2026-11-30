@@ -9,12 +9,13 @@ MODE_FILE="$PLUGIN_ROOT/data/expert-mode.txt"
 PROFILES_DIR="$PLUGIN_ROOT/profiles"
 CONTEXT_DIR="$PLUGIN_ROOT/context"
 
-# Read current mode, default to "off" if file missing
+# Read current mode. The mode file is untracked runtime state (gitignored),
+# so a missing or empty file means "off".
+MODE=""
 if [ -f "$MODE_FILE" ]; then
-  MODE="$(cat "$MODE_FILE" | tr -d '[:space:]')"
-else
-  MODE="off"
+  MODE="$(tr -d '[:space:]' < "$MODE_FILE")"
 fi
+[ -n "$MODE" ] || MODE="off"
 
 # Exit silently if off
 if [ "$MODE" = "off" ]; then

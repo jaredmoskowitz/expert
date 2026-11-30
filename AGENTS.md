@@ -23,7 +23,7 @@ hooks-handlers/
 context/
   <project-dir>.md     # Optional — loaded when cwd basename matches filename
 data/
-  expert-mode.txt      # Persisted mode: off | auto | <profile-slug>
+  expert-mode.txt      # Persisted mode: off | auto | <profile-slug> (gitignored; missing = off)
 docs/                  # Design notes and specs (not loaded at runtime)
 ```
 
